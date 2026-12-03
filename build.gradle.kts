@@ -1,4 +1,4 @@
 plugins {
-    id("com.android.application") version "8.13.0" apply false
-    id("org.jetbrains.kotlin.android") version "2.2.20" apply false
+    // AGP 9 からは Kotlin のサポートが組み込みになったので、Kotlin プラグインは不要
+    id("com.android.application") version "9.5.3" apply false
 }

@@ -1,6 +1,5 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
 }
 
 // 3D描画エンジン Filament のバージョン（glTF/GLB の読み込みとアニメーション再生に使う）
@@ -8,7 +7,7 @@ val filamentVersion = "1.81.0"
 
 android {
     namespace = "com.zeoncre.livewallpaper"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.zeoncre.livewallpaper"
@@ -52,10 +51,6 @@ android {
         // GLB を圧縮せずに入れる（読み込みが速くなる）
         noCompress += listOf("glb")
     }
-}
-
-kotlin {
-    jvmToolchain(17)
 }
 
 dependencies {
