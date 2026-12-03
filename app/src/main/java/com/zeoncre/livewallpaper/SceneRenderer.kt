@@ -60,7 +60,7 @@ class SceneRenderer(private val context: Context, private val config: WallpaperC
         view.antiAliasing = View.AntiAliasing.FXAA
         renderer.clearOptions = renderer.clearOptions.apply {
             clear = true
-            clearColor = floatArrayOf(0.93f, 0.89f, 0.80f, 1f)
+            clearColor = doubleArrayOf(0.93, 0.89, 0.80, 1.0)
         }
         setupLights()
         room = config.roomFile?.let { loadAsset(it) }?.also { setShadows(it, cast = true, receive = true) }
