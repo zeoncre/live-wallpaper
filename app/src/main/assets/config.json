@@ -1,0 +1,37 @@
+{
+  "_説明": "壁紙の設定ファイルです。キャラや動きを変えたいときは、ここを書きかえます。",
+
+  "character": {
+    "file": "models/character.glb",
+    "height": 1.4,
+    "position": [-0.3, 0.0, 0.5],
+    "rotationY": 15
+  },
+
+  "room": {
+    "file": "models/room.glb"
+  },
+
+  "camera": {
+    "eye": [0.0, 1.35, 4.2],
+    "target": [0.0, 0.85, 0.0],
+    "fov": 58,
+    "parallax": 0.35
+  },
+
+  "fps": 30,
+  "order": "sequence",
+  "crossFadeSeconds": 0.4,
+
+  "actions": [
+    { "animation": "Idle",     "seconds": 8, "loop": true },
+    { "animation": "Wave" },
+    { "animation": "Idle",     "seconds": 6, "loop": true },
+    { "animation": "Sitting",  "seconds": 7 },
+    { "animation": "Standing" },
+    { "animation": "Idle",     "seconds": 6, "loop": true },
+    { "animation": "Yes" },
+    { "animation": "ThumbsUp" },
+    { "animation": "Walking",  "seconds": 4, "loop": true }
+  ]
+}

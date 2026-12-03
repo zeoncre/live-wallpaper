@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">おへや壁紙</string>
+    <string name="wallpaper_name">おへや壁紙（3Dキャラ）</string>
+    <string name="wallpaper_description">お部屋の中で3Dキャラクターが過ごすライブ壁紙</string>
+    <string name="main_title">おへや壁紙</string>
+    <string name="main_body">下のボタンを押すと、壁紙の設定画面が開きます。\n\n設定画面で「壁紙を設定」を押し、「ホーム画面とロック画面」などを選ぶと完了です。</string>
+    <string name="main_button">壁紙に設定する</string>
+    <string name="open_failed">設定画面を開けませんでした。スマホの「壁紙とスタイル」→「その他の壁紙」から「おへや壁紙」を選んでください。</string>
+</resources>
